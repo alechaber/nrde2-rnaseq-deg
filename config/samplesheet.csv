@@ -1,0 +1,7 @@
+sample,fastq_1,fastq_2,strandedness
+control1,SRR7819990.fastq.gz,,auto
+control2,SRR7819991.fastq.gz,,auto
+control3,SRR7819992.fastq.gz,,auto
+treated1,SRR7819993.fastq.gz,,auto
+treated2,SRR7819994.fastq.gz,,auto
+treated3,SRR7819995.fastq.gz,,auto

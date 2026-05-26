@@ -1,0 +1,10 @@
+{
+    "max_memory": "22.GB",
+    "max_cpus": 4,
+    "max_time": "4.h",
+    "skip_trimming": false,
+    "skip_alignment": true,
+    "pseudo_aligner": "salmon",
+    "save_reference": true,
+    "extra_salmon_quant_args": "--gcBias"
+}
